@@ -42,6 +42,8 @@ meta <- meta %>%
 all_runs <- meta$run_id %>% as.character() %>% unique
 all_runs <- all_runs[!is.na(all_runs)]
 
+dir.create("./data/ASV_Tables")
+
 # RUN ON ALL SSU DATA ####
 for(seqrun in all_runs){
   
